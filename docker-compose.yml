@@ -26,6 +26,7 @@ services:
       - "7600:7600"
     volumes:
       - ./uploads:/app/uploads
+      - ./logs:/app/logs
     environment:
       SPRING_PROFILES_ACTIVE: ${PROFILE:-docker}
       SPRING_DATASOURCE_URL: ${DB_URL:-jdbc:postgresql://postgres:5432/taskflow?currentSchema=public}
