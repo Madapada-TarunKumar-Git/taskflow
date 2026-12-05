@@ -3,6 +3,6 @@ spring:
     name: docker-taskflow
   datasource:
     driver-class-name: org.postgresql.Driver
-    url: ${DOCKER_DB_URL}
-    username: ${DB_USERNAME}
-    password: ${DB_PASSWORD}
+    url: ${SPRING_DATASOURCE_URL:${DB_URL}}
+    username: ${SPRING_DATASOURCE_USERNAME:${DB_USERNAME}}
+    password: ${SPRING_DATASOURCE_PASSWORD:${DB_PASSWORD}}
